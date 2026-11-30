@@ -14,12 +14,12 @@ export default function robots(): MetadataRoute.Robots {
       },
       {
         userAgent: "Bingbot",
-        allow: "/",
+        allow: ["/", "/api/products/"],
         disallow: ["/api/", "/admin/", "/login"],
       },
       {
         userAgent: "*",
-        allow: "/",
+        allow: ["/", "/api/products/"],
         disallow: ["/api/", "/admin/", "/login"],
       },
     ],
