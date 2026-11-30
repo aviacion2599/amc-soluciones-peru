@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { db } from "@/lib/db";
-
+export const dynamic = "force-dynamic";
 const BASE_URL = "https://amcsolucionesperu.com";
 
 /**
