@@ -159,6 +159,9 @@ function ProductDetailContent({ slug }: { slug: string }) {
     "@type": "Product",
     name: p.name,
     description: p.summary,
+    image: p.images.map((img) =>
+  new URL(img.url, "https://www.amcsolucionesperu.com").href
+),
     sku: p.sku,
     brand: p.brand ? { "@type": "Brand", name: p.brand.name } : { "@type": "Brand", name: "AMC" },
     category: p.category.name,
