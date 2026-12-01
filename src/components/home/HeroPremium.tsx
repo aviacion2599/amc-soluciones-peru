@@ -199,7 +199,7 @@ export function HeroPremium() {
                   >
                     <Image
                       src={product.src}
-                      alt={`${product.model} — ${product.tagline}`}
+                      alt={`${product.model} - ${product.model.includes("CM") ? "Contadora de monedas" : "Contadora de billetes"} profesional | AMC Soluciones Perú`}
                       fill
                       sizes="(max-width: 767px) 320px, (max-width: 1024px) 450px, (max-width: 1280px) 550px, 650px"
                       className={`object-contain transition-transform duration-500 ${product.scale || ""}`}
