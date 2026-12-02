@@ -29,11 +29,11 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://amcsolucionesperu.com"),
   title: {
-    default: "AMC Soluciones Perú | Contadoras de Billetes y Monedas — Venta y Servicio Técnico en Perú",
+    default: "Contadoras de Billetes y Monedas | AMC Soluciones Perú",
     template: "%s | AMC Soluciones Perú",
   },
   description:
-    "AMC Soluciones Perú se especializa en la venta de contadoras profesionales de billetes y monedas, mantenimiento preventivo y correctivo, reparación, calibración, actualización de divisas y soporte técnico para equipos de procesamiento de efectivo.",
+  "Venta de contadoras y clasificadoras profesionales de billetes y monedas. Garantía de 18 meses, servicio técnico especializado y cobertura nacional.",
   keywords: [
     "precisión",
     "seguridad",
@@ -75,16 +75,23 @@ export const metadata: Metadata = {
     siteName: "AMC Soluciones Perú",
     locale: "es_PE",
     type: "website",
+    images: [
+  {
+    url: "/amc-9100.webp",
+    alt: "Contadora profesional AMC-9100",
+  },
+],
   },
   twitter: {
     card: "summary_large_image",
-    title: "AMC Soluciones Perú | Contadoras de Billetes y Servicio Técnico",
+    title: "Contadoras de Billetes y Monedas | AMC Soluciones Perú",
     description:
       "Soluciones profesionales para manejo de efectivo — Contadoras de billetes y monedas con detección avanzada, venta y servicio técnico en Perú.",
+ images: ["/amc-9100.webp"],
   },
   icons: {
     icon: [
-      { url: "/favicon-32x32.webp", sizes: "32x32", type: "image/webp" },
+      { url: "/favicon-192x192.webp", sizes: "192x192", type: "image/webp" },
       { url: "/favicon-16x16.webp", sizes: "16x16", type: "image/webp" },
     ],
     apple: "/apple-touch-icon.webp",
